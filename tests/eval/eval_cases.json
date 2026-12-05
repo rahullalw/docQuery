@@ -1,0 +1,31 @@
+[
+  {
+    "id": "refund_window",
+    "question": "How many days do customers have to request a refund?",
+    "expected_answerable": true,
+    "expected_keywords": ["30 days"],
+    "expected_page": 1
+  },
+  {
+    "id": "support_email",
+    "question": "What email address should customers contact for support?",
+    "expected_answerable": true,
+    "expected_keywords": ["support@docquery.example"],
+    "expected_page": 2
+  },
+  {
+    "id": "ceo_salary",
+    "question": "What is the CEO's annual salary?",
+    "expected_answerable": false,
+    "expected_keywords": [],
+    "expected_page": null
+  },
+  {
+    "id": "bitcoin_payment",
+    "question": "Does the company accept Bitcoin payments?",
+    "expected_answerable": false,
+    "expected_keywords": [],
+    "expected_page": null
+  }
+]
+
