@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DocQuery — Chat With Your Documents</title>
+  <link rel="stylesheet" href="/static/style.css" />
+  <script src="https://unpkg.com/htmx.org@2.0.4"></script>
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <header class="brand">
+        <h1>DocQuery</h1>
+        <p class="subtitle">Cited Q&amp;A for PDF &amp; DOCX</p>
+      </header>
+
+      <form id="upload-form" class="upload-box">
+        <label class="file-label" for="file-input">
+          <span>Choose PDF or DOCX</span>
+          <input id="file-input" type="file" name="file" accept=".pdf,.docx" required />
+        </label>
+        <button id="upload-btn" type="submit">Upload</button>
+        <p id="upload-error" class="error-text hidden"></p>
+      </form>
+
+      <div class="doc-list-header">Documents</div>
+      <ul id="doc-list" class="doc-list"></ul>
+    </aside>
+
+    <main class="chat-pane">
+      <div id="chat-header" class="chat-header">
+        <span id="active-doc-title">Select or upload a document</span>
+        <span id="active-doc-status" class="badge hidden"></span>
+      </div>
+
+      <div id="status-banner" class="status-banner hidden"></div>
+
+      <div id="messages" class="messages">
+        <div class="empty-state">
+          Upload a PDF or DOCX on the left to start asking questions with page citations.
+        </div>
+      </div>
+
+      <form id="chat-form" class="chat-form">
+        <input
+          id="question-input"
+          type="text"
+          placeholder="Ask a question about this document..."
+          autocomplete="off"
+          disabled
+          required
+        />
+        <button id="ask-btn" type="submit" disabled>Ask</button>
+      </form>
+    </main>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
+
